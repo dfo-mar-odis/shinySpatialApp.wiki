@@ -1,5 +1,3 @@
-Welcome to the shinySpatialApp wiki!
-
 This page documents the best practices for styling code in this project.  The following should be taken as guidelines but you also require a valid reason for not following them.  
 
 * Any RMD should be knitable using the knit button in RStudio
