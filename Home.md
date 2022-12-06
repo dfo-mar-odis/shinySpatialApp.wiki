@@ -49,9 +49,11 @@ The raw data used in the reports is stored in a wide variety of locations and fo
 ## Reporting Templates: 
 
 These are the templates that pick and choose which individual data sources will be included in the rendered report using “child” RMD chunks. At their simplest they look like something like the habitat section (app/templates/EN/context/habitat.rmd):  
+![picture1](https://user-images.githubusercontent.com/74926142/206003747-631a8254-9d72-4540-b2f6-eae56eacff5a.png)
 
  
 This template includes an intro paragraph and two individual data source sections. The most complicated section is the generic intro section (app/templates/EN/generic_intro.rmd) which includes summary tables and the whisker tags (the {{add_parts}} line below):  
+![Picture2](https://user-images.githubusercontent.com/74926142/206003786-fe2d0338-bd96-4537-9023-32d218a59ca2.png)
 
 These tags get replaced by text from the shiny app before the report is rendered and are what allows the dynamic table of contents in the app to work.   
 
