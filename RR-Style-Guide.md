@@ -6,3 +6,4 @@ This page documents the best practices for styling code in this project.  The fo
 * variables for sf objects should be identified with a trailing _sf
 * all data should be transformed into WGS84 (4326)
 * null should be the default empty value
+* All path's should be full paths created using here::here("..."). All scripts and markdown docs should work independent of the working directory.
